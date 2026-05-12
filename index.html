@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MuscleGold — Plan Alimenticio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-badge">Plan de Nutrición</div>
+  <h1>MUSCLE<span>GOLD</span></h1>
+  <p class="hero-sub">Alimentación estratégica para ganar masa muscular. 5 días de comidas altas en proteína, sabrosas y prácticas.</p>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">3400</div><div class="stat-label">kcal / día</div></div>
+    <div class="stat"><div class="stat-num">220g</div><div class="stat-label">Proteína</div></div>
+    <div class="stat"><div class="stat-num">5</div><div class="stat-label">Días de plan</div></div>
+    <div class="stat"><div class="stat-num">5</div><div class="stat-label">Comidas / día</div></div>
+  </div>
+  <div class="hero-divider"></div>
+  <div class="scroll-hint">scroll</div>
+</section>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="#">MG</a>
+    <ul class="nav-links">
+      <li><a href="#" onclick="showSection('dias')" id="nav-dias">Días 1–5</a></li>
+      <li><a href="#" onclick="showSection('compras')" id="nav-compras">Compras</a></li>
+      <li><a href="#" onclick="showSection('licuados')" id="nav-licuados">Licuados</a></li>
+      <li><a href="#" onclick="showSection('extra')" id="nav-extra">Extra Tips</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- SECTION: DÍAS -->
+<div class="section active" id="section-dias">
+  <div class="section-header">
+    <div class="section-eyebrow">Menú Semanal</div>
+    <div class="section-title">Elige tu <span>Día</span></div>
+    <div class="gold-line"></div>
+  </div>
+
+  <div class="day-tabs">
+    <button class="day-tab active" onclick="showDay(1, this)">Día 1</button>
+    <button class="day-tab" onclick="showDay(2, this)">Día 2</button>
+    <button class="day-tab" onclick="showDay(3, this)">Día 3</button>
+    <button class="day-tab" onclick="showDay(4, this)">Día 4</button>
+    <button class="day-tab" onclick="showDay(5, this)">Día 5</button>
+  </div>
+
+  <!-- DÍA 1 -->
+  <div class="day-content active meals-grid" id="day-1">
+    <div class="meal-card">
+      <div class="meal-type">🌅 Desayuno</div>
+      <div class="meal-name">Burritos de Huevo con Carne y Queso</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>3 huevos</li><li>120g carne molida</li><li>2 tortillas</li>
+          <li>40g queso manchego</li><li>½ aguacate</li><li>Salsa roja</li>
+        </ul>
+        <p class="meal-prep">Cocina la carne con sal y pimienta. Agrega huevo revuelto. Sirve en tortillas con queso y aguacate.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~45g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">780</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🥣 Snack</div>
+      <div class="meal-name">Yogurt Griego con Granola y Crema de Cacahuate</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>250g yogurt griego</li><li>50g granola</li><li>1 cda crema de cacahuate</li>
+          <li>1 plátano</li><li>Miel</li>
+        </ul>
+        <p class="meal-prep">Mezclar todo en bowl. ¡Rápido y delicioso!</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~28g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">600</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🍽️ Comida</div>
+      <div class="meal-name">Pasta Cremosa con Pollo Estilo Alfredo</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>180g pechuga</li><li>120g pasta</li><li>60ml crema</li>
+          <li>30g parmesano</li><li>Ajo y mantequilla</li>
+        </ul>
+        <p class="meal-prep">Cocina pasta. Saltea pollo y mezcla con salsa cremosa.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~55g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">950</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">⚡ Post-Entreno</div>
+      <div class="meal-name">Licuado de Chocolate y Avena</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>500ml leche</li><li>1 scoop proteína chocolate</li><li>80g avena</li>
+          <li>1 plátano</li><li>1 cda crema de cacahuate</li>
+        </ul>
+        <p class="meal-prep">Licuar todo hasta tener consistencia cremosa.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~45g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">700</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🌙 Cena</div>
+      <div class="meal-name">Tacos de Arrachera con Guacamole</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>200g arrachera</li><li>5 tortillas maíz</li>
+          <li>Guacamole</li><li>Cebolla y cilantro</li>
+        </ul>
+        <p class="meal-prep">Asar carne y servir en tacos con guacamole fresco.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~50g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">850</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DÍA 2 -->
+  <div class="day-content meals-grid" id="day-2">
+    <div class="meal-card">
+      <div class="meal-type">🌅 Desayuno</div>
+      <div class="meal-name">Hotcakes de Avena y Plátano</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>2 huevos</li><li>80g avena</li><li>1 plátano</li>
+          <li>1 scoop proteína vainilla</li><li>Miel</li>
+        </ul>
+        <p class="meal-prep">Licuar y cocinar como hotcakes en sartén antiadherente.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~40g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">700</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🥣 Snack</div>
+      <div class="meal-name">Sandwich Gourmet de Pavo</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Pan artesanal</li><li>120g pechuga de pavo</li>
+          <li>Queso panela</li><li>Aguacate</li><li>Mostaza miel</li>
+        </ul>
+        <p class="meal-prep">Armar sandwich y tostar en plancha caliente.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~35g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">550</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🍽️ Comida</div>
+      <div class="meal-name">Bowl de Arroz con Pollo Teriyaki</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>200g pollo</li><li>2 tazas arroz</li>
+          <li>Verduras salteadas</li><li>Salsa teriyaki</li>
+        </ul>
+        <p class="meal-prep">Saltear pollo, mezclar con arroz y bañar en salsa teriyaki.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~55g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">950</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">⚡ Post-Entreno</div>
+      <div class="meal-name">Frappé Proteico Café Vainilla</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Café frío</li><li>1 scoop proteína vainilla</li>
+          <li>Hielo</li><li>Leche</li><li>Canela</li>
+        </ul>
+        <p class="meal-prep">Licuar con hielo hasta tener textura frappé.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~30g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">350</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🌙 Cena</div>
+      <div class="meal-name">Hamburguesa Casera Doble</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>200g carne molida</li><li>Pan brioche</li>
+          <li>Queso cheddar</li><li>Papas cambray</li>
+        </ul>
+        <p class="meal-prep">Cocinar carne y servir con papas cambray horneadas.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~55g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">1000</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DÍA 3 -->
+  <div class="day-content meals-grid" id="day-3">
+    <div class="meal-card">
+      <div class="meal-type">🌅 Desayuno</div>
+      <div class="meal-name">Chilaquiles con Pollo y Huevo</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Totopos horneados</li><li>Salsa verde</li>
+          <li>120g pollo</li><li>2 huevos</li><li>Crema y queso</li>
+        </ul>
+        <p class="meal-prep">Mezclar salsa caliente con totopos, agregar toppings encima.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~45g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">850</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🥣 Snack</div>
+      <div class="meal-name">Mix Alto en Calorías</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Nueces</li><li>Almendras</li>
+          <li>Chocolate oscuro</li><li>Arándanos secos</li>
+        </ul>
+        <p class="meal-prep">Combinar en bolsa o recipiente para llevar a donde vayas.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~15g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">500</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🍽️ Comida</div>
+      <div class="meal-name">Burrito Gigante de Res</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Tortilla grande</li><li>180g bistec</li><li>Arroz</li>
+          <li>Frijoles</li><li>Queso</li><li>Guacamole</li>
+        </ul>
+        <p class="meal-prep">Rellenar tortilla con todo y dorar en comal.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~60g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">1000</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">⚡ Post-Entreno</div>
+      <div class="meal-name">Yogurt Power</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Yogurt griego</li><li>Fresas</li><li>Miel</li>
+          <li>Granola</li><li>Proteína en polvo</li>
+        </ul>
+        <p class="meal-prep">Mezclar proteína en polvo con yogurt y agregar toppings.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~40g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">500</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🌙 Cena</div>
+      <div class="meal-name">Quesadillas de Pollo con Aguacate</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Tortillas harina</li><li>150g pollo</li>
+          <li>Queso Oaxaca</li><li>Aguacate</li>
+        </ul>
+        <p class="meal-prep">Dorar quesadillas en comal hasta que el queso esté completamente derretido.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~45g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">750</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DÍA 4 -->
+  <div class="day-content meals-grid" id="day-4">
+    <div class="meal-card">
+      <div class="meal-type">🌅 Desayuno</div>
+      <div class="meal-name">Molletes con Carne y Queso</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>2 bolillos</li><li>Frijoles</li>
+          <li>120g carne molida</li><li>Queso gratinado</li><li>Pico de gallo</li>
+        </ul>
+        <p class="meal-prep">Hornear con queso hasta gratinar. Servir caliente con pico de gallo.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~40g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">850</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🥣 Snack</div>
+      <div class="meal-name">Smoothie Tropical</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Mango</li><li>Piña</li><li>Yogurt griego</li>
+          <li>Leche</li><li>Avena</li>
+        </ul>
+        <p class="meal-prep">Licuar todo con hielo hasta conseguir textura suave.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~30g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">550</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🍽️ Comida</div>
+      <div class="meal-name">Fajitas de Pollo con Arroz Mexicano</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>200g pollo</li><li>Pimientos</li>
+          <li>Arroz</li><li>Tortillas</li>
+        </ul>
+        <p class="meal-prep">Saltear todo a fuego alto y servir caliente acompañado de tortillas.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~55g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">900</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">⚡ Post-Entreno</div>
+      <div class="meal-name">Bagel de Salmón</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Bagel</li><li>Salmón ahumado</li>
+          <li>Queso crema</li><li>Aguacate</li>
+        </ul>
+        <p class="meal-prep">Tostar bagel y armar con capas de queso crema, salmón y aguacate.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~30g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">600</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🌙 Cena</div>
+      <div class="meal-name">Pizza Casera Proteica</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Base de pizza</li><li>150g pollo</li>
+          <li>Queso mozzarella</li><li>Pepperoni de pavo</li>
+        </ul>
+        <p class="meal-prep">Armar pizza y hornear a 200°C por 15 minutos hasta dorar.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~50g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">900</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DÍA 5 -->
+  <div class="day-content meals-grid" id="day-5">
+    <div class="meal-card">
+      <div class="meal-type">🌅 Desayuno</div>
+      <div class="meal-name">Tostadas Francesas Protein</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Pan brioche</li><li>3 huevos</li><li>Canela</li>
+          <li>Frutos rojos</li><li>Yogurt griego</li>
+        </ul>
+        <p class="meal-prep">Remojar pan en mezcla de huevo y cocinar en sartén con mantequilla.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~40g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">750</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🥣 Snack</div>
+      <div class="meal-name">Rollitos de Jamón y Queso</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Jamón de pavo</li><li>Queso panela</li>
+          <li>Nueces</li><li>Uvas</li>
+        </ul>
+        <p class="meal-prep">Enrollar el jamón con queso y acompañar con nueces y uvas.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~30g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">450</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🍽️ Comida</div>
+      <div class="meal-name">Bowl Tex-Mex de Carne</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>180g carne</li><li>Arroz</li><li>Frijoles</li>
+          <li>Elote</li><li>Guacamole</li><li>Queso</li>
+        </ul>
+        <p class="meal-prep">Servir en bowl grande con todos los ingredientes bien calientes.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~55g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">950</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">⚡ Post-Entreno</div>
+      <div class="meal-name">Licuado Oreo Fitness</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>Leche</li><li>Proteína chocolate</li><li>Avena</li>
+          <li>Galletas Oreo</li><li>Crema de cacahuate</li>
+        </ul>
+        <p class="meal-prep">Licuar todo hasta conseguir textura cremosa con trozos pequeños de Oreo.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~45g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">750</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-type">🌙 Cena</div>
+      <div class="meal-name">Pasta Boloñesa</div>
+      <div class="meal-body">
+        <div class="ingredients-label">Ingredientes</div>
+        <ul class="ingredients-list">
+          <li>180g carne molida</li><li>Pasta</li>
+          <li>Salsa tomate</li><li>Parmesano</li>
+        </ul>
+        <p class="meal-prep">Preparar salsa con carne y tomate a fuego lento. Mezclar con pasta al dente.</p>
+        <div class="meal-macros">
+          <div class="macro"><span class="macro-val">~55g</span><span class="macro-label">Proteína</span></div>
+          <div class="macro"><span class="macro-val">950</span><span class="macro-label">kcal</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION: COMPRAS -->
+<div class="section" id="section-compras">
+  <div class="section-header">
+    <div class="section-eyebrow">Lista Semanal</div>
+    <div class="section-title">Lista de <span>Compras</span></div>
+    <div class="gold-line"></div>
+  </div>
+  <div class="shopping-grid">
+    <div class="shopping-cat">
+      <div class="shopping-cat-header"><span class="cat-icon">🥩</span><span class="cat-title">Proteínas</span></div>
+      <ul class="shopping-items" onclick="toggleCheck(event)">
+        <li>Pechuga de pollo</li><li>Carne molida magra</li><li>Arrachera</li>
+        <li>Bistec de res</li><li>Huevos</li><li>Jamón de pavo</li>
+        <li>Pechuga de pavo</li><li>Salmón ahumado</li>
+        <li>Proteína en polvo (chocolate y vainilla)</li>
+      </ul>
+    </div>
+    <div class="shopping-cat">
+      <div class="shopping-cat-header"><span class="cat-icon">🧀</span><span class="cat-title">Quesos y Lácteos</span></div>
+      <ul class="shopping-items" onclick="toggleCheck(event)">
+        <li>Yogurt griego</li><li>Queso Oaxaca</li><li>Queso manchego</li>
+        <li>Queso cheddar</li><li>Queso parmesano</li><li>Mozzarella</li>
+        <li>Queso panela</li><li>Queso crema</li>
+        <li>Leche entera</li><li>Crema para cocinar</li>
+      </ul>
+    </div>
+    <div class="shopping-cat">
+      <div class="shopping-cat-header"><span class="cat-icon">🌾</span><span class="cat-title">Carbohidratos</span></div>
+      <ul class="shopping-items" onclick="toggleCheck(event)">
+        <li>Arroz blanco</li><li>Pasta (espagueti / penne)</li>
+        <li>Tortillas de maíz</li><li>Tortillas de harina</li>
+        <li>Pan brioche</li><li>Bagels</li><li>Bolillos</li>
+        <li>Avena en hojuelas</li><li>Granola</li>
+        <li>Papas cambray</li><li>Frijoles</li><li>Totopos horneados</li>
+      </ul>
+    </div>
+    <div class="shopping-cat">
+      <div class="shopping-cat-header"><span class="cat-icon">🥑</span><span class="cat-title">Frutas y Verduras</span></div>
+      <ul class="shopping-items" onclick="toggleCheck(event)">
+        <li>Plátanos</li><li>Fresas</li><li>Mango</li>
+        <li>Piña</li><li>Aguacates</li><li>Pimientos (rojo y verde)</li>
+        <li>Cebolla</li><li>Cilantro</li><li>Tomate</li>
+        <li>Ajo</li><li>Limones</li><li>Uvas</li><li>Arándanos secos</li>
+      </ul>
+    </div>
+    <div class="shopping-cat">
+      <div class="shopping-cat-header"><span class="cat-icon">🥜</span><span class="cat-title">Grasas Saludables</span></div>
+      <ul class="shopping-items" onclick="toggleCheck(event)">
+        <li>Crema de cacahuate natural</li><li>Nueces mixtas</li>
+        <li>Almendras</li><li>Aceite de oliva</li>
+        <li>Chocolate oscuro 70%+</li><li>Mantequilla</li>
+      </ul>
+    </div>
+    <div class="shopping-cat">
+      <div class="shopping-cat-header"><span class="cat-icon">🧂</span><span class="cat-title">Condimentos y Extras</span></div>
+      <ul class="shopping-items" onclick="toggleCheck(event)">
+        <li>Salsa verde</li><li>Salsa roja</li><li>Salsa teriyaki</li>
+        <li>Miel de abeja</li><li>Canela en polvo</li>
+        <li>Mostaza con miel</li><li>Sal y pimienta</li>
+        <li>Pepperoni de pavo</li><li>Galletas Oreo</li>
+        <li>Base para pizza</li><li>Salsa para pizza</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION: LICUADOS -->
+<div class="section" id="section-licuados">
+  <div class="section-header">
+    <div class="section-eyebrow">Suplementación Líquida</div>
+    <div class="section-title">Licuados para <span>Subir Masa</span></div>
+    <div class="gold-line"></div>
+  </div>
+  <div class="shakes-grid">
+    <div class="shake-card">
+      <div class="shake-name">Chocolate Peanut Butter</div>
+      <ul class="shake-ing">
+        <li>500ml leche entera</li><li>1 scoop proteína chocolate</li>
+        <li>80g avena</li><li>2 cdas crema de cacahuate</li>
+        <li>1 plátano maduro</li><li>1 cda miel</li>
+      </ul>
+      <div class="shake-macros">
+        <span>~800 kcal<small>Calorías</small></span>
+        <span>~45g<small>Proteína</small></span>
+      </div>
+    </div>
+    <div class="shake-card">
+      <div class="shake-name">Fresa Cheesecake</div>
+      <ul class="shake-ing">
+        <li>200g yogurt griego</li><li>150g fresas frescas</li>
+        <li>300ml leche</li><li>60g avena</li>
+        <li>1 scoop proteína vainilla</li><li>Hielo al gusto</li>
+      </ul>
+      <div class="shake-macros">
+        <span>~650 kcal<small>Calorías</small></span>
+        <span>~40g<small>Proteína</small></span>
+      </div>
+    </div>
+    <div class="shake-card">
+      <div class="shake-name">Café Mocha</div>
+      <ul class="shake-ing">
+        <li>200ml café frío (doble)</li><li>1 scoop proteína chocolate</li>
+        <li>300ml leche</li><li>60g avena</li>
+        <li>Hielo abundante</li><li>Canela al gusto</li>
+      </ul>
+      <div class="shake-macros">
+        <span>~500 kcal<small>Calorías</small></span>
+        <span>~35g<small>Proteína</small></span>
+      </div>
+    </div>
+    <div class="shake-card">
+      <div class="shake-name">Green Monster Muscle</div>
+      <ul class="shake-ing">
+        <li>1 puño espinacas</li><li>1 plátano congelado</li>
+        <li>300ml leche de almendras</li><li>1 scoop proteína vainilla</li>
+        <li>80g avena</li><li>1 cda mantequilla de almendra</li>
+      </ul>
+      <div class="shake-macros">
+        <span>~620 kcal<small>Calorías</small></span>
+        <span>~42g<small>Proteína</small></span>
+      </div>
+    </div>
+    <div class="shake-card">
+      <div class="shake-name">Mango Trópico Power</div>
+      <ul class="shake-ing">
+        <li>200g mango congelado</li><li>200g yogurt griego</li>
+        <li>250ml leche de coco</li><li>1 scoop proteína vainilla</li>
+        <li>60g avena</li><li>Cúrcuma (pizca)</li>
+      </ul>
+      <div class="shake-macros">
+        <span>~680 kcal<small>Calorías</small></span>
+        <span>~38g<small>Proteína</small></span>
+      </div>
+    </div>
+    <div class="shake-card">
+      <div class="shake-name">Oreo Bulking Shake</div>
+      <ul class="shake-ing">
+        <li>500ml leche entera</li><li>1 scoop proteína chocolate</li>
+        <li>4 galletas Oreo</li><li>80g avena</li>
+        <li>2 cdas crema de cacahuate</li><li>Hielo</li>
+      </ul>
+      <div class="shake-macros">
+        <span>~900 kcal<small>Calorías</small></span>
+        <span>~48g<small>Proteína</small></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION: EXTRA TIPS -->
+<div class="section" id="section-extra">
+  <div class="section-header">
+    <div class="section-eyebrow">Conocimiento</div>
+    <div class="section-title">Tips para <span>Ganar Masa</span></div>
+    <div class="gold-line"></div>
+  </div>
+  <div class="tips-grid">
+    <div class="tip-card">
+      <h3>⏰ Timing de Nutrientes</h3>
+      <p>El momento en que comes importa casi tanto como qué comes.</p>
+      <ul>
+        <li>Come carbohidratos complejos 2h antes del gym</li>
+        <li>Post-entreno: proteína + carbohidratos simples en 30 min</li>
+        <li>Antes de dormir: caseína o yogurt griego para síntesis nocturna</li>
+        <li>No pases más de 4-5h sin proteína</li>
+      </ul>
+    </div>
+    <div class="tip-card">
+      <h3>💧 Hidratación y Músculo</h3>
+      <p>El músculo es 70% agua. La deshidratación reduce fuerza hasta un 15%.</p>
+      <ul>
+        <li>Mínimo 3–4 litros de agua diarios en entrenamiento</li>
+        <li>Agrega electrolitos si entrenas más de 60 min</li>
+        <li>Toma 500ml de agua antes del desayuno cada mañana</li>
+        <li>La leche cuenta como hidratación y proteína</li>
+      </ul>
+    </div>
+    <div class="tip-card">
+      <h3>😴 Sueño = Anabolismo</h3>
+      <p>El 80% del crecimiento muscular ocurre durmiendo, no en el gym.</p>
+      <ul>
+        <li>Duerme 8–9 horas cada noche sin negociar</li>
+        <li>La GH (hormona de crecimiento) pica entre 11pm–2am</li>
+        <li>Come proteína de lenta digestión antes de dormir</li>
+        <li>Temperatura fresca mejora la calidad del sueño</li>
+      </ul>
+    </div>
+    <div class="tip-card">
+      <h3>🍳 Snacks Extra Alta Proteína</h3>
+      <p>Cuando necesitas sumar calorías rápido entre comidas:</p>
+      <ul>
+        <li>Tostadas con atún y aguacate (~30g proteína)</li>
+        <li>Bagel con crema de cacahuate y miel</li>
+        <li>Huevos cocidos con queso manchego</li>
+        <li>Licuado de leche entera + plátano + avena</li>
+        <li>Quesadilla rápida de queso y jamón</li>
+      </ul>
+    </div>
+    <div class="tip-card">
+      <h3>📈 Progresión de Calorías</h3>
+      <p>Para ganar masa sin exceso de grasa, controla tu superávit.</p>
+      <ul>
+        <li>Semana 1–2: +300 kcal sobre tu mantenimiento</li>
+        <li>Semana 3–4: +400–500 kcal si no sube el peso</li>
+        <li>Pésate cada lunes en ayunas para seguimiento</li>
+        <li>Meta: +0.5–1 kg por semana es ideal y limpio</li>
+      </ul>
+    </div>
+    <div class="tip-card">
+      <h3>🔄 Comidas Extra para días de mucho volumen</h3>
+      <p>Cuando el entrenamiento es intenso y largo, agrega:</p>
+      <ul>
+        <li>Arroz con huevos revueltos (rápido y calórico)</li>
+        <li>Tortillas con frijoles y queso fundido</li>
+        <li>Avena cocida con leche, miel y fruta</li>
+        <li>Pan artesanal con aguacate y huevo poché</li>
+        <li>Bowl de quinoa con pollo y verduras</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">MuscleGold</div>
+    <div class="footer-tagline">Nutrición de élite · Cuerpo de oro</div>
+    <div class="social-links">
+      <a href="https://facebook.com" target="_blank" class="social-link">
+        <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        Facebook
+      </a>
+      <a href="https://instagram.com" target="_blank" class="social-link">
+        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        Instagram
+      </a>
+      <a href="https://threads.net" target="_blank" class="social-link">
+        <svg viewBox="0 0 24 24"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.5 12.041c0-3.553.85-6.411 2.495-8.494C5.845 1.243 8.598.062 12.179.038h.014c2.746.018 5.151.806 6.95 2.282 1.785 1.463 2.788 3.564 2.995 6.237l.001.04-2.653.212-.001-.034c-.146-1.997-.879-3.549-2.179-4.609-1.282-1.045-3.027-1.58-5.115-1.594-2.654.017-4.73.859-6.172 2.508C4.56 6.555 3.936 9.048 3.936 12.041c0 2.985.624 5.478 1.84 6.996 1.442 1.723 3.519 2.59 6.17 2.607 2.116-.013 3.647-.507 4.837-1.584.946-.843 1.586-2.082 1.914-3.696.14-.684.219-1.542.231-2.526H12.186v-2.647h9.362c.05.388.076.784.076 1.173 0 1.622-.162 3.073-.48 4.321-.415 1.647-1.179 3.109-2.271 4.347-1.796 2.024-4.387 3.08-7.687 3.136z"/></svg>
+        Threads
+      </a>
+      <a href="https://youtube.com" target="_blank" class="social-link">
+        <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="var(--dark3)"/></svg>
+        YouTube
+      </a>
+      <a href="https://tiktok.com" target="_blank" class="social-link">
+        <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.28 6.28 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V9.37a8.16 8.16 0 004.77 1.52V7.44a4.85 4.85 0 01-1.01-.75z"/></svg>
+        TikTok
+      </a>
+    </div>
+    <p class="footer-copy">© 2025 MuscleGold — Todos los derechos reservados</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
